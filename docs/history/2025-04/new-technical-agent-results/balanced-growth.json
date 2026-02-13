@@ -1,0 +1,7900 @@
+[
+  {
+    "timestamp": 1726293798,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 12
+            },
+            {
+              "name": "ETH",
+              "value": 12
+            },
+            {
+              "name": "XRP",
+              "value": 12
+            },
+            {
+              "name": "SOL",
+              "value": 12
+            },
+            {
+              "name": "BNB",
+              "value": 12
+            },
+            {
+              "name": "USD",
+              "value": 40
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1726380198,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 12
+            },
+            {
+              "name": "ETH",
+              "value": 12
+            },
+            {
+              "name": "XRP",
+              "value": 2
+            },
+            {
+              "name": "SOL",
+              "value": 12
+            },
+            {
+              "name": "BNB",
+              "value": 12
+            },
+            {
+              "name": "USD",
+              "value": 50
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1726466598,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 22
+            },
+            {
+              "name": "ETH",
+              "value": 2
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 2
+            },
+            {
+              "name": "BNB",
+              "value": 12
+            },
+            {
+              "name": "USD",
+              "value": 61
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1726552998,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 12
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 2
+            },
+            {
+              "name": "BNB",
+              "value": 2
+            },
+            {
+              "name": "USD",
+              "value": 82
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1726639398,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 22
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 74
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1726725798,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 32
+            },
+            {
+              "name": "ETH",
+              "value": 11
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 10
+            },
+            {
+              "name": "SUI",
+              "value": 10
+            },
+            {
+              "name": "USD",
+              "value": 34
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1726812198,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 42
+            },
+            {
+              "name": "ETH",
+              "value": 11
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 11
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 10
+            },
+            {
+              "name": "SUI",
+              "value": 10
+            },
+            {
+              "name": "USD",
+              "value": 14
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1726898598,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 46
+            },
+            {
+              "name": "ETH",
+              "value": 11
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 11
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 9
+            },
+            {
+              "name": "SUI",
+              "value": 9
+            },
+            {
+              "name": "USD",
+              "value": 12
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1726984998,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 43
+            },
+            {
+              "name": "ETH",
+              "value": 8
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 16
+            },
+            {
+              "name": "BNB",
+              "value": 8
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 14
+            },
+            {
+              "name": "USD",
+              "value": 9
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1727071398,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 33
+            },
+            {
+              "name": "ETH",
+              "value": 14
+            },
+            {
+              "name": "XRP",
+              "value": 8
+            },
+            {
+              "name": "SOL",
+              "value": 12
+            },
+            {
+              "name": "BNB",
+              "value": 6
+            },
+            {
+              "name": "LINK",
+              "value": 8
+            },
+            {
+              "name": "SUI",
+              "value": 11
+            },
+            {
+              "name": "USD",
+              "value": 8
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1727157798,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 35
+            },
+            {
+              "name": "ETH",
+              "value": 20
+            },
+            {
+              "name": "XRP",
+              "value": 7
+            },
+            {
+              "name": "SOL",
+              "value": 18
+            },
+            {
+              "name": "BNB",
+              "value": 5
+            },
+            {
+              "name": "LINK",
+              "value": 7
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 7
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1727244198,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 35
+            },
+            {
+              "name": "ETH",
+              "value": 23
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 22
+            },
+            {
+              "name": "BNB",
+              "value": 12
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 5
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1727330598,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 23
+            },
+            {
+              "name": "ETH",
+              "value": 30
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 29
+            },
+            {
+              "name": "BNB",
+              "value": 2
+            },
+            {
+              "name": "LINK",
+              "value": 10
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 4
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1727416998,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 18
+            },
+            {
+              "name": "ETH",
+              "value": 31
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 30
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 7
+            },
+            {
+              "name": "SUI",
+              "value": 9
+            },
+            {
+              "name": "USD",
+              "value": 3
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1727503398,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 13
+            },
+            {
+              "name": "ETH",
+              "value": 29
+            },
+            {
+              "name": "XRP",
+              "value": 8
+            },
+            {
+              "name": "SOL",
+              "value": 29
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 12
+            },
+            {
+              "name": "SUI",
+              "value": 6
+            },
+            {
+              "name": "USD",
+              "value": 2
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1727589798,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 21
+            },
+            {
+              "name": "ETH",
+              "value": 31
+            },
+            {
+              "name": "XRP",
+              "value": 8
+            },
+            {
+              "name": "SOL",
+              "value": 30
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 6
+            },
+            {
+              "name": "USD",
+              "value": 2
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1727676198,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 19
+            },
+            {
+              "name": "ETH",
+              "value": 28
+            },
+            {
+              "name": "XRP",
+              "value": 7
+            },
+            {
+              "name": "SOL",
+              "value": 27
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 15
+            },
+            {
+              "name": "USD",
+              "value": 2
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1727762598,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 19
+            },
+            {
+              "name": "ETH",
+              "value": 18
+            },
+            {
+              "name": "XRP",
+              "value": 7
+            },
+            {
+              "name": "SOL",
+              "value": 17
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 25
+            },
+            {
+              "name": "USD",
+              "value": 12
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1727848998,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 19
+            },
+            {
+              "name": "ETH",
+              "value": 8
+            },
+            {
+              "name": "XRP",
+              "value": 17
+            },
+            {
+              "name": "SOL",
+              "value": 7
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 35
+            },
+            {
+              "name": "USD",
+              "value": 12
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1727935398,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 4
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 2
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 35
+            },
+            {
+              "name": "USD",
+              "value": 55
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1728021798,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 4
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 2
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 25
+            },
+            {
+              "name": "USD",
+              "value": 65
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1728108198,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 4
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 35
+            },
+            {
+              "name": "USD",
+              "value": 56
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1728194598,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 4
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 35
+            },
+            {
+              "name": "USD",
+              "value": 56
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1728280998,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 4
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 35
+            },
+            {
+              "name": "USD",
+              "value": 56
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1728367398,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 11
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 11
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 45
+            },
+            {
+              "name": "USD",
+              "value": 29
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1728453798,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 11
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 11
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 55
+            },
+            {
+              "name": "USD",
+              "value": 19
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1728558428,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 11
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 11
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 45
+            },
+            {
+              "name": "USD",
+              "value": 29
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1728644828,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 45
+            },
+            {
+              "name": "USD",
+              "value": 49
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1728731228,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 11
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 11
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 55
+            },
+            {
+              "name": "USD",
+              "value": 19
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1728817628,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 21
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 11
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 63
+            },
+            {
+              "name": "USD",
+              "value": 1
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1728904028,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 22
+            },
+            {
+              "name": "ETH",
+              "value": 8
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 15
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 51
+            },
+            {
+              "name": "USD",
+              "value": 1
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1728990428,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 23
+            },
+            {
+              "name": "ETH",
+              "value": 13
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 18
+            },
+            {
+              "name": "BNB",
+              "value": 8
+            },
+            {
+              "name": "LINK",
+              "value": 8
+            },
+            {
+              "name": "SUI",
+              "value": 28
+            },
+            {
+              "name": "USD",
+              "value": 1
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1729076828,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 23
+            },
+            {
+              "name": "ETH",
+              "value": 23
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 18
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 18
+            },
+            {
+              "name": "USD",
+              "value": 15
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1729166415,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 23
+            },
+            {
+              "name": "ETH",
+              "value": 23
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 20
+            },
+            {
+              "name": "BNB",
+              "value": 8
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 13
+            },
+            {
+              "name": "USD",
+              "value": 11
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1729252815,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 27
+            },
+            {
+              "name": "ETH",
+              "value": 27
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 17
+            },
+            {
+              "name": "BNB",
+              "value": 7
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 11
+            },
+            {
+              "name": "USD",
+              "value": 9
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1729342815,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 34
+            },
+            {
+              "name": "ETH",
+              "value": 34
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 15
+            },
+            {
+              "name": "BNB",
+              "value": 6
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 8
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1729429215,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 36
+            },
+            {
+              "name": "ETH",
+              "value": 36
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 16
+            },
+            {
+              "name": "BNB",
+              "value": 4
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 5
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1729515615,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 26
+            },
+            {
+              "name": "ETH",
+              "value": 26
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 28
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 12
+            },
+            {
+              "name": "USD",
+              "value": 5
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1729602015,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 16
+            },
+            {
+              "name": "ETH",
+              "value": 26
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 18
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 11
+            },
+            {
+              "name": "SUI",
+              "value": 2
+            },
+            {
+              "name": "USD",
+              "value": 25
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1729688415,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 16
+            },
+            {
+              "name": "ETH",
+              "value": 26
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 28
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 11
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 16
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1729774815,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 36
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 48
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 11
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1729861215,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 36
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 48
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 11
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1729947615,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 36
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 58
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 1
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1730037615,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 33
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 61
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 1
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1730127615,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 44
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 50
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 1
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1730214015,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 49
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 38
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 8
+            },
+            {
+              "name": "USD",
+              "value": 1
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1730304015,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 49
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 38
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 8
+            },
+            {
+              "name": "USD",
+              "value": 1
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1730390415,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 39
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 28
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 28
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1730476815,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 24
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 38
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 33
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1730563215,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 14
+            },
+            {
+              "name": "ETH",
+              "value": 11
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 48
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 23
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1730653216,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 4
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 38
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 53
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1730739616,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 28
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 66
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1730826016,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 11
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 18
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 11
+            },
+            {
+              "name": "SUI",
+              "value": 11
+            },
+            {
+              "name": "USD",
+              "value": 46
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1730916015,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 11
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 11
+            },
+            {
+              "name": "SOL",
+              "value": 11
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 11
+            },
+            {
+              "name": "SUI",
+              "value": 11
+            },
+            {
+              "name": "DOGE",
+              "value": 11
+            },
+            {
+              "name": "ADA",
+              "value": 11
+            },
+            {
+              "name": "SHIB",
+              "value": 11
+            },
+            {
+              "name": "USD",
+              "value": 10
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1731002415,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 7
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 13
+            },
+            {
+              "name": "SOL",
+              "value": 13
+            },
+            {
+              "name": "BNB",
+              "value": 7
+            },
+            {
+              "name": "LINK",
+              "value": 13
+            },
+            {
+              "name": "SUI",
+              "value": 13
+            },
+            {
+              "name": "DOGE",
+              "value": 13
+            },
+            {
+              "name": "ADA",
+              "value": 7
+            },
+            {
+              "name": "SHIB",
+              "value": 7
+            },
+            {
+              "name": "USD",
+              "value": 6
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1731088815,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 4
+            },
+            {
+              "name": "ETH",
+              "value": 6
+            },
+            {
+              "name": "XRP",
+              "value": 13
+            },
+            {
+              "name": "SOL",
+              "value": 13
+            },
+            {
+              "name": "BNB",
+              "value": 4
+            },
+            {
+              "name": "LINK",
+              "value": 13
+            },
+            {
+              "name": "SUI",
+              "value": 13
+            },
+            {
+              "name": "DOGE",
+              "value": 13
+            },
+            {
+              "name": "ADA",
+              "value": 9
+            },
+            {
+              "name": "SHIB",
+              "value": 9
+            },
+            {
+              "name": "USD",
+              "value": 3
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1731178815,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 8
+            },
+            {
+              "name": "ETH",
+              "value": 9
+            },
+            {
+              "name": "XRP",
+              "value": 13
+            },
+            {
+              "name": "SOL",
+              "value": 13
+            },
+            {
+              "name": "BNB",
+              "value": 8
+            },
+            {
+              "name": "LINK",
+              "value": 7
+            },
+            {
+              "name": "SUI",
+              "value": 13
+            },
+            {
+              "name": "DOGE",
+              "value": 13
+            },
+            {
+              "name": "ADA",
+              "value": 11
+            },
+            {
+              "name": "SHIB",
+              "value": 4
+            },
+            {
+              "name": "USD",
+              "value": 1
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1731265215,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 6
+            },
+            {
+              "name": "ETH",
+              "value": 15
+            },
+            {
+              "name": "XRP",
+              "value": 10
+            },
+            {
+              "name": "SOL",
+              "value": 18
+            },
+            {
+              "name": "BNB",
+              "value": 6
+            },
+            {
+              "name": "LINK",
+              "value": 5
+            },
+            {
+              "name": "SUI",
+              "value": 10
+            },
+            {
+              "name": "DOGE",
+              "value": 18
+            },
+            {
+              "name": "ADA",
+              "value": 8
+            },
+            {
+              "name": "SHIB",
+              "value": 3
+            },
+            {
+              "name": "USD",
+              "value": 1
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1731351615,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 11
+            },
+            {
+              "name": "XRP",
+              "value": 7
+            },
+            {
+              "name": "SOL",
+              "value": 20
+            },
+            {
+              "name": "BNB",
+              "value": 12
+            },
+            {
+              "name": "LINK",
+              "value": 11
+            },
+            {
+              "name": "SUI",
+              "value": 14
+            },
+            {
+              "name": "DOGE",
+              "value": 13
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 9
+            },
+            {
+              "name": "USD",
+              "value": 1
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1731438015,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 11
+            },
+            {
+              "name": "ETH",
+              "value": 20
+            },
+            {
+              "name": "XRP",
+              "value": 17
+            },
+            {
+              "name": "SOL",
+              "value": 10
+            },
+            {
+              "name": "BNB",
+              "value": 2
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 14
+            },
+            {
+              "name": "DOGE",
+              "value": 22
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 1
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1731528015,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 19
+            },
+            {
+              "name": "ETH",
+              "value": 9
+            },
+            {
+              "name": "XRP",
+              "value": 15
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 2
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 21
+            },
+            {
+              "name": "DOGE",
+              "value": 20
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 10
+            },
+            {
+              "name": "USD",
+              "value": 1
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1731614415,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 14
+            },
+            {
+              "name": "ETH",
+              "value": 2
+            },
+            {
+              "name": "XRP",
+              "value": 8
+            },
+            {
+              "name": "SOL",
+              "value": 2
+            },
+            {
+              "name": "BNB",
+              "value": 2
+            },
+            {
+              "name": "LINK",
+              "value": 2
+            },
+            {
+              "name": "SUI",
+              "value": 50
+            },
+            {
+              "name": "DOGE",
+              "value": 16
+            },
+            {
+              "name": "ADA",
+              "value": 2
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 1
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1731700815,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 4
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 40
+            },
+            {
+              "name": "DOGE",
+              "value": 6
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 43
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1731787215,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 4
+            },
+            {
+              "name": "ETH",
+              "value": 6
+            },
+            {
+              "name": "XRP",
+              "value": 6
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 6
+            },
+            {
+              "name": "SUI",
+              "value": 40
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 6
+            },
+            {
+              "name": "SHIB",
+              "value": 6
+            },
+            {
+              "name": "USD",
+              "value": 23
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1731873615,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 16
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 30
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 46
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1731960015,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 16
+            },
+            {
+              "name": "SOL",
+              "value": 11
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 30
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 36
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1732046415,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 11
+            },
+            {
+              "name": "ETH",
+              "value": 11
+            },
+            {
+              "name": "XRP",
+              "value": 6
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 40
+            },
+            {
+              "name": "DOGE",
+              "value": 11
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 16
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1732132815,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 6
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 30
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 11
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 46
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1732219215,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 8
+            },
+            {
+              "name": "XRP",
+              "value": 13
+            },
+            {
+              "name": "SOL",
+              "value": 8
+            },
+            {
+              "name": "BNB",
+              "value": 8
+            },
+            {
+              "name": "LINK",
+              "value": 8
+            },
+            {
+              "name": "SUI",
+              "value": 30
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 18
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 4
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1732305615,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 3
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 8
+            },
+            {
+              "name": "SUI",
+              "value": 20
+            },
+            {
+              "name": "DOGE",
+              "value": 11
+            },
+            {
+              "name": "ADA",
+              "value": 8
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 45
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1732392015,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 3
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 8
+            },
+            {
+              "name": "SUI",
+              "value": 10
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 8
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 65
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1732478415,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 3
+            },
+            {
+              "name": "SOL",
+              "value": 11
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 18
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 18
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 44
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1732564815,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 8
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 8
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 76
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1732651215,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 8
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 83
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1732741215,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 8
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 83
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1732827615,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1732914015,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1733000415,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1733086815,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1733173215,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1733259615,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 11
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 80
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1733346015,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1733432415,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1733518815,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1733605215,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 11
+            },
+            {
+              "name": "XRP",
+              "value": 11
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 11
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 11
+            },
+            {
+              "name": "ADA",
+              "value": 11
+            },
+            {
+              "name": "SHIB",
+              "value": 11
+            },
+            {
+              "name": "USD",
+              "value": 30
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1733691615,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 11
+            },
+            {
+              "name": "XRP",
+              "value": 11
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 11
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 11
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 11
+            },
+            {
+              "name": "USD",
+              "value": 40
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1733781616,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1733868016,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1733954416,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1734040816,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1734127216,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1734213616,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1734300016,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1734386416,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1734472816,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1734559216,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1734645616,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1734649215,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1734735615,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1734822015,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1734908415,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1734994815,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1735081215,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 8
+            },
+            {
+              "name": "ETH",
+              "value": 9
+            },
+            {
+              "name": "XRP",
+              "value": 10
+            },
+            {
+              "name": "SOL",
+              "value": 9
+            },
+            {
+              "name": "BNB",
+              "value": 10
+            },
+            {
+              "name": "LINK",
+              "value": 10
+            },
+            {
+              "name": "SUI",
+              "value": 9
+            },
+            {
+              "name": "DOGE",
+              "value": 8
+            },
+            {
+              "name": "ADA",
+              "value": 8
+            },
+            {
+              "name": "SHIB",
+              "value": 8
+            },
+            {
+              "name": "USD",
+              "value": 11
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1735167615,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 7
+            },
+            {
+              "name": "ETH",
+              "value": 8
+            },
+            {
+              "name": "XRP",
+              "value": 9
+            },
+            {
+              "name": "SOL",
+              "value": 8
+            },
+            {
+              "name": "BNB",
+              "value": 9
+            },
+            {
+              "name": "LINK",
+              "value": 9
+            },
+            {
+              "name": "SUI",
+              "value": 8
+            },
+            {
+              "name": "DOGE",
+              "value": 7
+            },
+            {
+              "name": "ADA",
+              "value": 7
+            },
+            {
+              "name": "SHIB",
+              "value": 7
+            },
+            {
+              "name": "USD",
+              "value": 21
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1735254015,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1735340415,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1735426815,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1735513215,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1735599615,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1735689616,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1735776016,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 11
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 80
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1735862416,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 11
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 11
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 70
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1735948816,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 11
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 21
+            },
+            {
+              "name": "DOGE",
+              "value": 11
+            },
+            {
+              "name": "BNB",
+              "value": 11
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 11
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 30
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1736035216,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 11
+            },
+            {
+              "name": "ETH",
+              "value": 11
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 11
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 11
+            },
+            {
+              "name": "SUI",
+              "value": 11
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 40
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1736121616,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1736208016,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1736294416,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1736384415,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1736470815,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1736557215,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 11
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 80
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1736643615,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 11
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 80
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1736730015,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 11
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 80
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1736816415,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 11
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 11
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 70
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1736902815,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 11
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 11
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 11
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 60
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1736989215,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 11
+            },
+            {
+              "name": "ETH",
+              "value": 11
+            },
+            {
+              "name": "XRP",
+              "value": 11
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 11
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 50
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1737075615,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 21
+            },
+            {
+              "name": "XRP",
+              "value": 21
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 11
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 40
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1737162015,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 11
+            },
+            {
+              "name": "XRP",
+              "value": 11
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 70
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1737248415,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1737334815,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1737424815,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1737511215,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1737601216,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 11
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 11
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 70
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1737691215,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 11
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 11
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 70
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1737784815,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 11
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 11
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 11
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 60
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1737871215,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "BTC",
+              "value": 1
+            },
+            {
+              "name": "ETH",
+              "value": 1
+            },
+            {
+              "name": "XRP",
+              "value": 1
+            },
+            {
+              "name": "SOL",
+              "value": 1
+            },
+            {
+              "name": "DOGE",
+              "value": 1
+            },
+            {
+              "name": "BNB",
+              "value": 1
+            },
+            {
+              "name": "LINK",
+              "value": 1
+            },
+            {
+              "name": "ADA",
+              "value": 1
+            },
+            {
+              "name": "SUI",
+              "value": 1
+            },
+            {
+              "name": "SHIB",
+              "value": 1
+            },
+            {
+              "name": "USD",
+              "value": 90
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1737957615,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "USD",
+              "value": 100
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1738044015,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "USD",
+              "value": 100
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": 1738137615,
+    "tentacles": [
+      {
+        "name": "IndexTradingMode",
+        "config": {
+          "index_content": [
+            {
+              "name": "USD",
+              "value": 100
+            }
+          ],
+          "refresh_interval": 1,
+          "required_strategies": [],
+          "required_time_frames": [
+            "1d"
+          ],
+          "sell_unindexed_traded_coins": true,
+          "rebalance_trigger_min_percent": 3.75
+        }
+      }
+    ]
+  }
+]

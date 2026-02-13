@@ -1,0 +1,10 @@
+node_modules
+dist
+.turbo
+venv
+
+# local
+Dockerfile
+user
+tentacles
+logs
