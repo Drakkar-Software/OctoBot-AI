@@ -1,2 +1,2 @@
 OctoBot[full]==2.0.16
-OctoBot-Script==0.0.29
+OctoBot-Script==0.1.0
