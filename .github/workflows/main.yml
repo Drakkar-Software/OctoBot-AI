@@ -5,6 +5,10 @@ on:
       - '*'
   pull_request:
 
+# Restrict the GITHUB_TOKEN to read-only by default for all jobs.
+# Individual jobs that require write access should declare it explicitly.
+permissions: read-all
+
 jobs:
   lint:
     name: ${{ matrix.os }}${{ matrix.arch }} - Python ${{ matrix.version }} - lint
@@ -59,6 +63,12 @@ jobs:
   publish:
     needs: tests
     if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags')
+    permissions:
+      contents: read  # minimum needed to check out source for sdist build
+    # SECURITY NOTE: pinning to @master is unsafe because a force-push to that branch
+    # can silently change the workflow code that runs with repo secrets.
+    # Drakkar-Software/.github currently has no version tags; once a tag (e.g. @v1) is
+    # published, replace @master below with that tag.
     uses: Drakkar-Software/.github/.github/workflows/python3_sdist_workflow.yml@master
     secrets:
       PYPI_OFFICIAL_UPLOAD_URL: ${{ secrets.PYPI_OFFICIAL_UPLOAD_URL }}
@@ -71,6 +81,8 @@ jobs:
       - lint
       - tests
       - publish
+    # SECURITY NOTE: same @master pinning concern as the publish job above.
+    # Replace with a version tag once one is available in Drakkar-Software/.github.
     uses: Drakkar-Software/.github/.github/workflows/failure_notify_workflow.yml@master
     secrets:
       DISCORD_GITHUB_WEBHOOK: ${{ secrets.DISCORD_GITHUB_WEBHOOK }}
